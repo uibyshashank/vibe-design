@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --saas-canvas: #f8fafc;
+  --saas-surface: #ffffff;
+  --saas-accent: #4338ca;
+}
+
+body {
+  background-color: var(--saas-canvas);
+  color: #0f172a;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

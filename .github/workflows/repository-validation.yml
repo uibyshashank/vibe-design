@@ -1,0 +1,39 @@
+name: Repository Validation
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run full repository validation
+        run: python3 scripts/validation/validate_repo.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build React + TypeScript starter
+        working-directory: starter-kits/react-typescript
+        run: npm ci && npx tsc --noEmit && npm run build
+      - name: Build Next.js starter
+        working-directory: starter-kits/nextjs
+        run: npm ci && npx tsc --noEmit && npm run build
+      - name: Build SaaS Dashboard example
+        working-directory: examples/saas-dashboard
+        run: npm ci && npx tsc --noEmit && npm run build
+      - name: Build Ecommerce example
+        working-directory: examples/ecommerce
+        run: npm ci && npx tsc --noEmit && npm run build
+      - name: Build Mobile App example
+        working-directory: examples/mobile-app
+        run: npm ci && npx tsc --noEmit && npm run build

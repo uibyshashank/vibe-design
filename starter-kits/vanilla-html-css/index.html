@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Vibe Design accessible Vanilla HTML, CSS, and JavaScript starter template." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='4' fill='%230f766e'/></svg>" />
+    <title>Vibe Design — Vanilla Starter</title>
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a href="#" class="brand">Vibe Design Starter</a>
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="#form-section">Feedback Form</a></li>
+            <li><a href="#states-section">UI States</a></li>
+            <li><button type="button" id="open-modal-btn" class="btn btn-secondary">Open Modal</button></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <section class="card">
+        <h1>Design in the Browser, Refine in Figma</h1>
+        <p class="lead-text">
+          This accessible starter demonstrates semantic HTML, design tokens, form validation,
+          a keyboard-friendly modal, toast feedback, and all four core UI states.
+        </p>
+      </section>
+
+      <div class="grid-2">
+        <section id="form-section" class="card">
+          <h2>Accessible Form</h2>
+          <form id="demo-form" novalidate>
+            <div class="field">
+              <label for="project-name">Project Name</label>
+              <input id="project-name" name="projectName" type="text" placeholder="e.g., Clinic Booking Portal" required />
+              <p id="project-name-error" class="error-text" hidden></p>
+            </div>
+            <button type="submit" class="btn btn-primary">Save Project</button>
+          </form>
+        </section>
+
+        <section id="states-section" class="card">
+          <h2>UI State Explorer</h2>
+          <div class="state-actions">
+            <button type="button" class="btn btn-secondary" data-state="loading">Loading</button>
+            <button type="button" class="btn btn-secondary" data-state="empty">Empty</button>
+            <button type="button" class="btn btn-secondary" data-state="error">Error</button>
+            <button type="button" class="btn btn-secondary" data-state="success">Success</button>
+          </div>
+          <div id="state-output" class="status-box" aria-live="polite">
+            Select a state button above to preview how the interface responds.
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div id="modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-panel">
+        <h2 id="modal-title">Confirm Action</h2>
+        <p class="muted-text">Press Escape or click Close to return focus to the trigger button.</p>
+        <div class="modal-actions">
+          <button type="button" id="close-modal-btn" class="btn btn-secondary">Close</button>
+          <button type="button" id="confirm-modal-btn" class="btn btn-primary">Confirm</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

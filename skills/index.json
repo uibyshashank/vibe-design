@@ -1,0 +1,377 @@
+{
+  "version": "1.0.0",
+  "description": "Machine-readable skill dependency graph and metadata index for Vibe Design's 22 foundational skills.",
+  "qualityFramework": "quality-standards/design-quality-framework.md",
+  "skills": [
+    {
+      "id": "vd-01",
+      "name": "Product Discovery",
+      "category": "discovery",
+      "path": "skills/discovery/product-discovery.md",
+      "levels": [0, 1, 2, 3, 4],
+      "prerequisites": [],
+      "parallelWith": [],
+      "inputs": ["Raw product idea", "Known constraints"],
+      "outputs": ["1-page Product Discovery Brief", "Top 3 tasks", "v1 non-goals"],
+      "agents": ["agents/project-manager.md"],
+      "validationCriteria": [
+        "Problem statement describes a user pain point, not a UI solution",
+        "At least 3 explicit non-goals listed",
+        "Measurable success criteria defined"
+      ]
+    },
+    {
+      "id": "vd-02",
+      "name": "UX Research",
+      "category": "ux-research",
+      "path": "skills/ux-research/ux-research.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-01"],
+      "parallelWith": ["vd-03"],
+      "inputs": ["Product Discovery Brief"],
+      "outputs": ["UX Research Summary", "Verified facts vs assumptions"],
+      "agents": ["agents/design-researcher.md"],
+      "validationCriteria": [
+        "Every insight cites a real source or observation",
+        "Assumptions separated from verified facts",
+        "At least 3 concrete design implications listed"
+      ]
+    },
+    {
+      "id": "vd-03",
+      "name": "Competitor Analysis",
+      "category": "ux-research",
+      "path": "skills/ux-research/competitor-analysis.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-01"],
+      "parallelWith": ["vd-02"],
+      "inputs": ["Product domain", "3-5 public competitors"],
+      "outputs": ["Competitor Comparison Matrix", "3-point takeaway summary"],
+      "agents": ["agents/design-researcher.md"],
+      "validationCriteria": [
+        "Only real verified products included",
+        "Focuses on UX/IA/workflows, not just screenshots",
+        "No proprietary branding or layouts copied"
+      ]
+    },
+    {
+      "id": "vd-04",
+      "name": "User Flow Design",
+      "category": "information-architecture",
+      "path": "skills/information-architecture/user-flow-design.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-01"],
+      "parallelWith": ["vd-05"],
+      "inputs": ["Core user tasks", "Entry points"],
+      "outputs": ["Mermaid user-flow diagram", "Required UI states table"],
+      "agents": ["agents/ux-designer.md"],
+      "validationCriteria": [
+        "Clear start, end, and zero dead-end screens",
+        "Empty, error, and cancel states mapped"
+      ]
+    },
+    {
+      "id": "vd-05",
+      "name": "Information Architecture",
+      "category": "information-architecture",
+      "path": "skills/information-architecture/information-architecture.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-01"],
+      "parallelWith": ["vd-04"],
+      "inputs": ["Product Discovery Brief", "Feature inventory"],
+      "outputs": ["Navigation Map", "Route and menu naming rules"],
+      "agents": ["agents/ux-designer.md"],
+      "validationCriteria": [
+        "Top-level navigation has <= 7 items",
+        "Core tasks reachable in <= 3 clicks/taps",
+        "Mobile navigation strategy defined"
+      ]
+    },
+    {
+      "id": "vd-06",
+      "name": "Wireframe Planning",
+      "category": "wireframing",
+      "path": "skills/wireframing/wireframe-planning.md",
+      "levels": [0, 1, 2, 3, 4],
+      "prerequisites": ["vd-04", "vd-05"],
+      "parallelWith": [],
+      "inputs": ["User Flow", "Information Architecture"],
+      "outputs": ["Low-fidelity structural wireframe spec"],
+      "agents": ["agents/ux-designer.md"],
+      "validationCriteria": [
+        "Primary action obvious without colour",
+        "Mobile (375px) and Desktop (1440px) layouts specified",
+        "Zero Lorem ipsum placeholder text"
+      ]
+    },
+    {
+      "id": "vd-07",
+      "name": "Visual Design",
+      "category": "visual-design",
+      "path": "skills/visual-design/visual-design.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-06"],
+      "parallelWith": ["vd-08", "vd-09", "vd-10"],
+      "inputs": ["Product context", "Wireframe Plan"],
+      "outputs": ["Visual Direction Spec"],
+      "agents": ["agents/ui-designer.md"],
+      "validationCriteria": [
+        "Primary action clear within 3 seconds",
+        "WCAG AA contrast >= 4.5:1",
+        "Zero generic AI visual clichés"
+      ]
+    },
+    {
+      "id": "vd-08",
+      "name": "Typography Systems",
+      "category": "typography",
+      "path": "skills/typography/typography-systems.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-06"],
+      "parallelWith": ["vd-07", "vd-09", "vd-10"],
+      "inputs": ["Product tone", "Reading context"],
+      "outputs": ["Typography tokens", "Heading scale rules"],
+      "agents": ["agents/ui-designer.md", "agents/design-system-architect.md"],
+      "validationCriteria": [
+        "Body text >= 16px",
+        "Heading hierarchy never skips levels",
+        "Line length constrained to 55-75ch"
+      ]
+    },
+    {
+      "id": "vd-09",
+      "name": "Colour Systems",
+      "category": "colour-systems",
+      "path": "skills/colour-systems/colour-systems.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-06"],
+      "parallelWith": ["vd-07", "vd-08", "vd-10"],
+      "inputs": ["Product tone", "Theme requirements"],
+      "outputs": ["Semantic CSS colour tokens"],
+      "agents": ["agents/ui-designer.md", "agents/design-system-architect.md"],
+      "validationCriteria": [
+        "Normal text >= 4.5:1 contrast",
+        "Meaning never relies on colour alone",
+        "No hardcoded hex codes in components"
+      ]
+    },
+    {
+      "id": "vd-10",
+      "name": "Spacing and Layout",
+      "category": "layout-design",
+      "path": "skills/layout-design/spacing-and-layout.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-06"],
+      "parallelWith": ["vd-07", "vd-08", "vd-09"],
+      "inputs": ["Wireframe Plan", "Target breakpoints"],
+      "outputs": ["Layout grid rules", "4px/8px spacing tokens"],
+      "agents": ["agents/ui-designer.md", "agents/design-system-architect.md"],
+      "validationCriteria": [
+        "Zero arbitrary pixel values outside scale",
+        "Clean Flexbox/Grid layout",
+        "Zero horizontal scrollbars at 375/768/1440"
+      ]
+    },
+    {
+      "id": "vd-11",
+      "name": "Component Architecture",
+      "category": "component-design",
+      "path": "skills/component-design/component-architecture.md",
+      "levels": [2, 3, 4],
+      "prerequisites": ["vd-08", "vd-09", "vd-10"],
+      "parallelWith": ["vd-12"],
+      "inputs": ["Design tokens", "Required UI states"],
+      "outputs": ["Typed reusable component specs"],
+      "agents": ["agents/design-system-architect.md"],
+      "validationCriteria": [
+        "No duplicated component markup",
+        "All interactive states supported",
+        "Component Contract checklist complete"
+      ]
+    },
+    {
+      "id": "vd-12",
+      "name": "Design Systems",
+      "category": "design-systems",
+      "path": "skills/design-systems/design-systems.md",
+      "levels": [2, 3, 4],
+      "prerequisites": ["vd-08", "vd-09", "vd-10"],
+      "parallelWith": ["vd-11"],
+      "inputs": ["Typography, Colour, Spacing, Component specs"],
+      "outputs": ["Centralised token stylesheet", "System governance rules"],
+      "agents": ["agents/design-system-architect.md"],
+      "validationCriteria": [
+        "Single source of truth for tokens",
+        "Components consume tokens rather than magic numbers"
+      ]
+    },
+    {
+      "id": "vd-13",
+      "name": "Responsive UI",
+      "category": "responsive-design",
+      "path": "skills/responsive-design/responsive-ui.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-10"],
+      "parallelWith": ["vd-14", "vd-15"],
+      "inputs": ["Wireframe Plan", "UI components"],
+      "outputs": ["Responsive layout verified at 375/768/1440"],
+      "agents": ["agents/frontend-engineer.md"],
+      "validationCriteria": [
+        "scrollWidth <= innerWidth at 375/768/1440",
+        "Mobile touch targets >= 44x44px"
+      ]
+    },
+    {
+      "id": "vd-14",
+      "name": "Accessibility",
+      "category": "accessibility",
+      "path": "skills/accessibility/accessibility.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-09", "vd-11"],
+      "parallelWith": ["vd-13", "vd-15"],
+      "inputs": ["UI code or running localhost page"],
+      "outputs": ["Accessible UI code", "WCAG 2.2 AA checklist"],
+      "agents": ["agents/accessibility-reviewer.md"],
+      "validationCriteria": [
+        "100% keyboard operable (Tab, Shift+Tab, Enter, Escape)",
+        "Contrast >= 4.5:1 text and >= 3:1 UI controls",
+        "prefers-reduced-motion respected"
+      ]
+    },
+    {
+      "id": "vd-15",
+      "name": "Interaction Design",
+      "category": "interaction-design",
+      "path": "skills/interaction-design/interaction-design.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-04", "vd-11"],
+      "parallelWith": ["vd-13", "vd-14", "vd-16"],
+      "inputs": ["User Flow", "Component Architecture"],
+      "outputs": ["Interactive state coverage (loading/empty/error/success)"],
+      "agents": ["agents/ux-designer.md", "agents/frontend-engineer.md"],
+      "validationCriteria": [
+        "Async actions show loading and handle errors",
+        "Empty states guide next action",
+        "Destructive actions confirm or allow undo"
+      ]
+    },
+    {
+      "id": "vd-16",
+      "name": "Microinteractions",
+      "category": "interaction-design",
+      "path": "skills/interaction-design/microinteractions.md",
+      "levels": [2, 3, 4],
+      "prerequisites": ["vd-15"],
+      "parallelWith": ["vd-17"],
+      "inputs": ["Working interactive components"],
+      "outputs": ["Subtle 120-220ms GPU-friendly transitions"],
+      "agents": ["agents/frontend-engineer.md"],
+      "validationCriteria": [
+        "Transitions <= 250ms",
+        "Respects prefers-reduced-motion",
+        "Animates only transform and opacity"
+      ]
+    },
+    {
+      "id": "vd-17",
+      "name": "Animation Direction",
+      "category": "animation",
+      "path": "skills/animation/animation-direction.md",
+      "levels": [2, 3, 4],
+      "prerequisites": ["vd-07"],
+      "parallelWith": ["vd-16"],
+      "inputs": ["Product tone", "Animated transitions list"],
+      "outputs": ["Motion tokens and rules"],
+      "agents": ["agents/ui-designer.md", "agents/frontend-engineer.md"],
+      "validationCriteria": [
+        "Every animation serves a UX purpose",
+        "Global reduced-motion fallback implemented",
+        "CLS < 0.1"
+      ]
+    },
+    {
+      "id": "vd-18",
+      "name": "Frontend UI Development",
+      "category": "frontend-development",
+      "path": "skills/frontend-development/frontend-ui-development.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-11", "vd-13", "vd-14", "vd-15"],
+      "parallelWith": [],
+      "inputs": ["Wireframe Plan", "Design Tokens", "Target Stack"],
+      "outputs": ["Working, type-safe, accessible frontend code"],
+      "agents": ["agents/frontend-engineer.md"],
+      "validationCriteria": [
+        "tsc --noEmit and npm run build pass with zero errors",
+        "Zero hardcoded secrets in frontend files",
+        "Semantic HTML used throughout"
+      ]
+    },
+    {
+      "id": "vd-19",
+      "name": "Browser QA",
+      "category": "browser-testing",
+      "path": "skills/browser-testing/browser-qa.md",
+      "levels": [0, 1, 2, 3, 4],
+      "prerequisites": ["vd-18"],
+      "parallelWith": ["vd-21"],
+      "inputs": ["Running localhost server in Google Chrome"],
+      "outputs": ["Browser QA Report with Verified/Failed/Not Tested labels"],
+      "agents": ["agents/browser-qa-engineer.md"],
+      "validationCriteria": [
+        "Tested at 375px, 768px, and 1440px",
+        "Zero uncaught console or 404 network errors",
+        "Keyboard and modal focus trap verified"
+      ]
+    },
+    {
+      "id": "vd-20",
+      "name": "Chrome-to-Figma Import",
+      "category": "figma-workflow",
+      "path": "skills/figma-workflow/chrome-to-figma-import.md",
+      "levels": [1, 2, 3, 4],
+      "prerequisites": ["vd-19"],
+      "parallelWith": [],
+      "inputs": ["Validated Chrome page", "Figma file"],
+      "outputs": ["Organised Figma frames ready for refinement"],
+      "agents": ["agents/browser-qa-engineer.md", "agents/ui-designer.md"],
+      "validationCriteria": [
+        "Text layers editable",
+        "Fixed/floating elements checked and reconstructed if omitted",
+        "Repeated elements promoted to Figma Components"
+      ]
+    },
+    {
+      "id": "vd-21",
+      "name": "Design Review",
+      "category": "design-review",
+      "path": "skills/design-review/design-review.md",
+      "levels": [2, 3, 4],
+      "prerequisites": ["vd-18"],
+      "parallelWith": ["vd-19"],
+      "inputs": ["Running interface or Figma frames", "Discovery Brief"],
+      "outputs": ["Prioritised critique (Critical / High / Polish)"],
+      "agents": ["agents/design-critic.md"],
+      "validationCriteria": [
+        "Every critique cites a concrete principle or measurement",
+        "Both visual quality and UX clarity evaluated"
+      ]
+    },
+    {
+      "id": "vd-22",
+      "name": "Design Handoff",
+      "category": "handoff",
+      "path": "skills/handoff/design-handoff.md",
+      "levels": [2, 3, 4],
+      "prerequisites": ["vd-19", "vd-21"],
+      "parallelWith": [],
+      "inputs": ["Refined Figma file or verified prototype", "Design tokens"],
+      "outputs": ["Complete Developer Handoff package"],
+      "agents": ["agents/design-system-architect.md", "agents/frontend-engineer.md"],
+      "validationCriteria": [
+        "Responsive behaviour (375/768/1440) documented",
+        "All 4 system states documented",
+        "Accessibility and keyboard rules explicitly stated"
+      ]
+    }
+  ]
+}

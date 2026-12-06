@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --store-canvas: #fafaf9;
+  --store-surface: #ffffff;
+  --store-accent: #9a3412;
+}
+
+body {
+  background-color: var(--store-canvas);
+  color: #1c1917;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

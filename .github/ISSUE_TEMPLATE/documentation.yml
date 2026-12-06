@@ -1,0 +1,16 @@
+name: Documentation or Resource Suggestion
+description: Suggest a clarification, beginner guide improvement, or verified external resource
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be clarified or added?
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Source, Licence & Verification (for external resources)
+      description: Include direct URL, pricing/open-source status, licence (if applicable), and date verified.

@@ -1,0 +1,35 @@
+name: Bug Report
+description: Report a broken link, starter kit error, or inaccurate documentation
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for helping improve Vibe Design! Please never include API keys, passwords, or personal paths.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly.
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: File or URL
+      placeholder: e.g., starter-kits/react-typescript/ or methodology/chrome-to-figma.md
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Run ...
+        3. See error ...
+  - type: input
+    id: environment
+    attributes:
+      label: Environment (OS, Browser, Node version if applicable)
+      placeholder: e.g., macOS, Chrome 130, Node 22
