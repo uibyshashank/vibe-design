@@ -1,4 +1,4 @@
-# 10 — Quality Assurance
+# 10: Quality Assurance
 
 **Skills:** `vd-14` (`Accessibility`), `vd-19` (`Browser QA`), `vd-21` (`Design Review`) · **Owners:** `Browser QA Engineer`, `Accessibility Reviewer`, `Design Critic`
 

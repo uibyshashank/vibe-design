@@ -1,4 +1,4 @@
-# 01 — Discovery
+# 01: Discovery
 
 **Skill:** `vd-01` (`Product Discovery`) · **Owner:** `Project Manager`
 

@@ -27,4 +27,4 @@ We aim to acknowledge reports within 72 hours and resolve confirmed issues promp
 4. **Safe Scripts & CI:** All scripts in `scripts/` must be non-destructive, avoid arbitrary remote code execution (`curl | bash`), and use least-privilege permissions in `.github/workflows/`.
 5. **Licence & Attribution:** Never redistribute third-party assets, fonts, or external skills without verifying their licence.
 
-For full engineering security standards, read [Quality Standards — Security](quality-standards/security.md).
+For full engineering security standards, read [Quality Standards, Security](quality-standards/security.md).

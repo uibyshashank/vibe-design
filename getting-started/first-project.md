@@ -40,7 +40,7 @@ Open your AI coding agent (such as Google Antigravity) in this project and try a
 
 > "In `starter-kits/react-typescript`, update the primary accent colour token to a deep teal (`#0F766E`) with accessible hover and focus states, and verify contrast meets WCAG AA (>= 4.5:1)."
 
-Refresh Chrome—or watch it hot-reload automatically—to see your change live.
+Refresh Chrome (or watch it hot-reload automatically) to see your change live.
 
 ## Step 4: Bring It into Figma (Optional)
 

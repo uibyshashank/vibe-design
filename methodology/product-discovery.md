@@ -1,7 +1,7 @@
 # Stage 1: Product Discovery
 
 ## 1. What Is This?
-Product discovery means understanding **who** you are building for, **what problem** you are solving, and **which features** actually matter—before generating a single screen.
+Product discovery means understanding **who** you are building for, **what problem** you are solving, and **which features** actually matter, before generating a single screen.
 
 ## 2. Why Does It Matter?
 AI coding agents can generate attractive-looking screens in seconds. Without product discovery, you end up with polished-looking software that solves the wrong problem or confuses users.

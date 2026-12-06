@@ -1,4 +1,4 @@
-# Guided Entry — Start Your Project
+# Guided Entry: Start Your Project
 
 Welcome to **Vibe Design**. Instead of guessing which folder to open first, answer three quick questions below to get your exact starting path.
 
@@ -11,9 +11,9 @@ Vibe Design guides you from a raw **idea** to a **working, browser-validated web
 
 | Who You Are / What You Are Building | Recommended Track | Start Here |
 | --- | --- | --- |
-| **Absolute Beginner (Level 0)** — Never used Figma, HTML, CSS, or AI agents | **Light Track (4 stages)** | [Level 0 Path](../learning-paths/absolute-beginner.md) -> [Vanilla Starter](../starter-kits/vanilla-html-css/README.md) |
-| **Simple Marketing / Landing Page** | **Light Track (4 stages)** | [Guided Workflow — Light Track](../docs/phase-4/guided-workflow.md#light-track) |
-| **Web App, SaaS, Ecommerce, or Mobile App** | **Standard Track (15 stages)** | [Guided Workflow — Standard Track](../docs/phase-4/guided-workflow.md#standard-track) -> [React + TS Starter](../starter-kits/react-typescript/README.md) |
+| **Absolute Beginner (Level 0)**, Never used Figma, HTML, CSS, or AI agents | **Light Track (4 stages)** | [Level 0 Path](../learning-paths/absolute-beginner.md) -> [Vanilla Starter](../starter-kits/vanilla-html-css/README.md) |
+| **Simple Marketing / Landing Page** | **Light Track (4 stages)** | [Guided Workflow, Light Track](../docs/phase-4/guided-workflow.md#light-track) |
+| **Web App, SaaS, Ecommerce, or Mobile App** | **Standard Track (15 stages)** | [Guided Workflow, Standard Track](../docs/phase-4/guided-workflow.md#standard-track) -> [React + TS Starter](../starter-kits/react-typescript/README.md) |
 | **Senior Designer / Design Lead** | **Governance & Architecture** | [Senior Path](../learning-paths/senior-designer.md) & [Design Lead Path](../learning-paths/design-lead.md) |
 
 ## 3. What You Need Before Beginning

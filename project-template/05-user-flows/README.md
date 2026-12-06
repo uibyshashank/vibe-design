@@ -1,4 +1,4 @@
-# 05 — User Flows
+# 05: User Flows
 
 **Skills:** `vd-04` (`User Flow Design`), `vd-15` (`Interaction Design`) · **Owner:** `UX Designer`
 

@@ -4,7 +4,7 @@
 
 **Vibe Design** is an open-source learning and practical design ecosystem. It shows you how to go from an idea to a working website or app interface using AI-assisted development, a web browser, and Figma.
 
-In traditional design, you start by drawing boxes and text manually in a design tool like Figma, and only later does a developer turn those drawings into real code. In Vibe Design, you use **AI-assisted coding** (often called *vibe coding*—describing what you want in plain English while an AI agent writes the code) to build a real, interactive interface early, test it in Google Chrome, and then bring that interface into Figma to polish it.
+In traditional design, you start by drawing boxes and text manually in a design tool like Figma, and only later does a developer turn those drawings into real code. In Vibe Design, you use **AI-assisted coding** (often called *vibe coding*, describing what you want in plain English while an AI agent writes the code) to build a real, interactive interface early, test it in Google Chrome, and then bring that interface into Figma to polish it.
 
 ## 2. Why Does It Matter?
 

@@ -1,4 +1,4 @@
-# Phase 3 — Issue Tracker
+# Phase 3: Issue Tracker
 
 ## Resolved Issues (`[VERIFIED]`)
 

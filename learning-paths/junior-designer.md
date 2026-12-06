@@ -1,4 +1,4 @@
-# Level 2 — Intermediate / Junior Designer
+# Level 2: Intermediate / Junior Designer
 
 **Who this is for:** Designers who have completed a course or started working professionally and want to master product thinking, research synthesis, IA, interaction design, component architecture, design systems, prototyping, frontend collaboration, and accessibility.
 
@@ -6,7 +6,7 @@
 Architect a multi-view interface with reusable components, semantic design tokens, WCAG 2.2 AA accessibility, and complete interaction states.
 
 ## 2. Prerequisites
-- [Level 1 — Beginner Designer](beginner-designer.md) or equivalent layout and wireframing experience.
+- [Level 1: Beginner Designer](beginner-designer.md) or equivalent layout and wireframing experience.
 
 ## 3. Recommended Skills
 - [`ux-research`](../skills/ux-research/ux-research.md) & [`competitor-analysis`](../skills/ux-research/competitor-analysis.md)
@@ -30,4 +30,4 @@ Architect a multi-view interface with reusable components, semantic design token
 - [ ] Lighthouse Desktop Accessibility score `100` with zero missing form labels.
 
 ## 7. Next Learning Stage
-- [Level 3 — Experienced Designer / Design Engineer](mid-level-designer.md)
+- [Level 3: Experienced Designer / Design Engineer](mid-level-designer.md)

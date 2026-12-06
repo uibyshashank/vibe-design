@@ -1,4 +1,4 @@
-# 04 — Information Architecture
+# 04: Information Architecture
 
 **Skill:** `vd-05` (`Information Architecture`) · **Owner:** `UX Designer`  
 *(Optional on single-page Light Track projects.)*

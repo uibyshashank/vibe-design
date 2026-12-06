@@ -4,7 +4,7 @@
 `design-handoff`
 
 ## Purpose
-Deliver a complete, unambiguous handoff package—combining refined Figma frames, design tokens, state specs, accessibility notes, and verified frontend code—so engineering can ship with confidence.
+Deliver a complete, unambiguous handoff package (combining refined Figma frames, design tokens, state specs, accessibility notes, and verified frontend code) so engineering can ship with confidence.
 
 ## When to Use It
 At the end of Stage 11, when a feature or product is ready for production engineering.
@@ -31,7 +31,7 @@ A complete Handoff Package (Figma link + token reference + state & accessibility
 - Handing off only the "happy path" desktop frame and leaving engineers to guess mobile layout and error handling.
 
 ## Beginner Explanation
-Design Handoff is passing the baton cleanly to developers—giving them the exact measurements, states, and working examples they need so nothing gets lost in translation.
+Design Handoff is passing the baton cleanly to developers, giving them the exact measurements, states, and working examples they need so nothing gets lost in translation.
 
 ## Advanced Considerations
 Use automated token sync (e.g., Style Dictionary / Figma Variables) and link Storybook or live prototype URLs directly inside Figma annotations.

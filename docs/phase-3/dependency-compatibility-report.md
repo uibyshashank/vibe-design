@@ -1,4 +1,4 @@
-# Phase A — Dependency & Compatibility Report
+# Phase A: Dependency & Compatibility Report
 
 **Audit Date:** 2026-12-06  
 **Scope:** All 5 Node.js projects in `starter-kits/` and `examples/`, plus `vanilla-html-css/` and CI workflows.
@@ -38,7 +38,7 @@
 
 ## 3. Required & Recommended Changes
 
-- **Required Changes:** None for current build/security health — all 5 `npm audit` runs report `0 vulnerabilities`, and all TypeScript + production builds pass.
+- **Required Changes:** None for current build/security health: all 5 `npm audit` runs report `0 vulnerabilities`, and all TypeScript + production builds pass.
 - **Recommended Changes (Future / Low Risk):**
   1. Add `"engines": { "node": ">=20.0.0" }` to `package.json` files so contributors get a clear warning on older Node versions.
   2. Update `.github/workflows/repository-validation.yml` to also build and typecheck `examples/saas-dashboard`, `examples/ecommerce`, and `examples/mobile-app` (currently it only builds `starter-kits/react-typescript` and `starter-kits/nextjs`).

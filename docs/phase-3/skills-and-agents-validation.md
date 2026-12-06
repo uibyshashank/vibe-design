@@ -1,4 +1,4 @@
-# Phase H — Skills & Agent Architecture Validation
+# Phase H: Skills & Agent Architecture Validation
 
 **Audit Date:** 2026-12-06  
 **Scope:** 22 foundational skills in `skills/`, `agents/global-rules.md`, and 9 specialised agent roles in `agents/`.

@@ -13,7 +13,7 @@ Operations consoles, support triage queues, inventory trackers, and approval das
 `vd-01` -> `vd-04`, `vd-05` -> `vd-06` -> `vd-08`, `vd-09`, `vd-10` -> `vd-11` -> `vd-13`, `vd-14`, `vd-15` -> `vd-18` -> `vd-19` -> `vd-22`.
 
 ## 5. Recommended Agents
-`Project Manager` (coordinator), `UX Designer`, `Design System Architect`, `Frontend Engineer`, `Accessibility Reviewer`, `Browser QA Engineer`. *(Lean `UI Designer` involvement—reuse existing tokens.)*
+`Project Manager` (coordinator), `UX Designer`, `Design System Architect`, `Frontend Engineer`, `Accessibility Reviewer`, `Browser QA Engineer`. *(Lean `UI Designer` involvement, reuse existing tokens.)*
 
 ## 6. UX & Design Deliverables
 - Task-optimised IA, keyboard-friendly forms/tables, confirmation dialogs for destructive actions, and clear inline error recovery.

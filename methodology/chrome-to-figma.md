@@ -12,7 +12,7 @@ After validating your interface in Google Chrome, you can capture the rendered D
   - Supports direct clipboard paste (`Cmd/Ctrl + V`) from the extension into Figma.
   - Supports multiple responsive viewports (desktop, tablet, mobile) and light/dark themes.
   - Downloads missing Google/web fonts automatically where available.
-- **Pricing Model (verified):** Freemium — Free plan includes 10 free imports/month (requires a free divriots ONE account); Pro plan is paid (billed monthly or annually) for unlimited imports, bulk imports, and high-res image rendering.
+- **Pricing Model (verified):** Freemium: Free plan includes 10 free imports/month (requires a free divriots ONE account); Pro plan is paid (billed monthly or annually) for unlimited imports, bulk imports, and high-res image rendering.
 - **Verified Limitations:**
   - Requires a Chromium-based browser for the extension (no native Safari or Firefox extension).
   - Complex CSS animations, `<canvas>` / WebGL elements, and intricate blur/shadow filters may not map 1:1 to Figma's rendering engine.

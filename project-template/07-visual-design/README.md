@@ -1,4 +1,4 @@
-# 07 — Visual Design
+# 07: Visual Design
 
 **Skills:** `vd-07` (`Visual Design`), `vd-08` (`Typography`), `vd-09` (`Colour`), `vd-10` (`Spacing`), `vd-17` (`Animation`) · **Owner:** `UI Designer`
 

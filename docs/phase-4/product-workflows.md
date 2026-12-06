@@ -11,7 +11,7 @@ The five adaptive workflows live in [`workflows/`](../../workflows/README.md) an
 ## Structural Walkthrough 1: Marketing Website (`workflows/marketing-website.md`)
 - **Scenario:** Single-page launch site for a local design studio using the **Light Track**.
 - **Walkthrough Result:**
-  1. `vd-01` (`PROJECT-BRIEF.md`) defines target audience, primary CTA ("Book a Consultation"), and non-goals in 5 minutes—skipping `02-research/` and `04-information-architecture/` per Adaptive Rule 1.
+ 1. `vd-01` (`PROJECT-BRIEF.md`) defines target audience, primary CTA ("Book a Consultation"), and non-goals in 5 minutes, skipping `02-research/` and `04-information-architecture/` per Adaptive Rule 1.
   2. `vd-06` + `vd-07`–`vd-10` define section priority (Hero -> Services -> Case Studies -> CTA) and `max-w-prose` typography tokens in `07-visual-design/`.
   3. `vd-18` builds on `starter-kits/vanilla-html-css/` (or `nextjs/` for multi-page SEO).
   4. `vd-19` verifies `375×812`, `768×1024`, `1440×900`, `<meta name="description">`, and zero console errors.

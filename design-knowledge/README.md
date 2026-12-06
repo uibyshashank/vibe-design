@@ -1,6 +1,6 @@
 # Design Knowledge Base
 
-Core UI/UX theory explained in plain, practical English—with real product examples so you can apply every concept immediately.
+Core UI/UX theory explained in plain, practical English, with real product examples so you can apply every concept immediately.
 
 ## Topics
 

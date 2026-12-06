@@ -13,9 +13,9 @@ npm run dev
 Open the local URL printed in Terminal (typically `http://localhost:5173`) in **Google Chrome**.
 
 ## Scripts
-- `npm run dev` — Start local development server.
-- `npm run build` — Build production bundle in `dist/`.
-- `npm run typecheck` — Run TypeScript validation (`tsc --noEmit`).
+- `npm run dev`: Start local development server.
+- `npm run build`: Build production bundle in `dist/`.
+- `npm run typecheck`: Run TypeScript validation (`tsc --noEmit`).
 
 ## What Is Included
 - **Design Tokens:** Defined in `src/index.css` and mapped in `tailwind.config.js`.

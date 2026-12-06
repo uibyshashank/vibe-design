@@ -15,7 +15,7 @@ When building any multi-screen product or aligning design and frontend engineeri
 ## Step-by-Step Instructions
 1. Centralise all design tokens in one file (e.g., `tokens.css` + Tailwind config).
 2. Document each core component's purpose, when to use it, when *not* to use it, and its variants.
-3. Enforce token usage in code—ban one-off hex codes or arbitrary spacing values.
+3. Enforce token usage in code, ban one-off hex codes or arbitrary spacing values.
 4. Keep Figma Variables and component names synchronised with code tokens.
 
 ## Expected Outputs

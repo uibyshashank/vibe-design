@@ -14,7 +14,7 @@ After Wireframe Planning, when establishing the look and feel of a product.
 
 ## Step-by-Step Instructions
 1. Choose a visual tone tailored to the product domain (e.g., clinical clarity for healthcare, high-density precision for analytics).
-2. Establish clear visual hierarchy using size, weight, contrast, and whitespace—not random boxes or gradients.
+2. Establish clear visual hierarchy using size, weight, contrast, and whitespace, not random boxes or gradients.
 3. Apply a restrained palette (1 primary accent, neutral surfaces, semantic states) and 1–2 font families.
 4. Remove decorative clutter (unnecessary blobs, heavy drop shadows, meaningless icons).
 

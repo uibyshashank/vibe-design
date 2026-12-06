@@ -1,8 +1,8 @@
-# Phase 4 — Guided Design Engineering System: Implementation Plan
+# Phase 4: Guided Design Engineering System: Implementation Plan
 
-**Milestone:** 4.1 — Architecture and Workflow Design  
+**Milestone:** 4.1, Architecture and Workflow Design  
 **Date:** 2026-12-06  
-**Status:** Proposed — Awaiting User Approval before Milestone 4.2 Implementation
+**Status:** Proposed, Awaiting User Approval before Milestone 4.2 Implementation
 
 ---
 
@@ -40,16 +40,16 @@ Based on direct inspection of the Vibe Design workspace root and [`docs/phase-3/
 
 | Workstream | Identified Gap |
 | --- | --- |
-| **01 — Unified Entry Point** | No single guided "Start Here" decision router that maps *Idea + Experience Level + Product Type* to an exact lightweight or full workflow. |
-| **02 — Experience-Based Learning Paths** | Existing `learning-paths/` lack structured **learning objectives, practical exercises, expected deliverables, and evaluation criteria** per level, and Level 0 lacks plain-English explanations of "what is a digital product / UI / UX / wireframe / design system". |
-| **03 — Connected Skill System** | Skills lack unique IDs (`vd-01`…`vd-22`), machine-readable metadata (`skills/index.json`), experience-level tags, prerequisite/parallel dependency maps, and mapped agent roles. |
-| **04 — Specialised Agent Orchestration** | `agents/` defines roles and boundaries, but lacks a formal **orchestration model** (single primary coordinator per workflow, explicit handoff payload, shared context, and anti-duplication rules). |
-| **05 — Project Workspace** | No reusable, lightweight project workspace template (`project-template/` or `workspaces/`) showing where discovery, research, IA, tokens, code, QA, and handoff artefacts live. |
-| **06 — Product Workflow Engine** | No adaptive playbooks for the 5 product categories (SaaS dashboards, ecommerce, mobile apps, marketing sites, internal tools) that scale research/UX rigour to project complexity. |
-| **07 — Design Quality Engine** | `quality-standards/` defines 7 qualitative docs, but lacks a unified, non-arbitrary evaluation matrix separating **automated checks**, **manual reviews**, and **untested criteria**. |
-| **08 — Design-to-Code-to-Figma** | `methodology/chrome-to-figma.md` needs integration of Phase 3.2/3.3 empirical findings (e.g., `position: fixed` omission `FIG-02`, manual bottom-nav reconstruction, editable text/SVG vector expectations). |
-| **09 — Starter Kit Improvements** | Starters work and pass Lighthouse 100; minor gap `VIS-02` (inline styles in `vanilla-html-css/index.html`) and clearer guided-workflow README links. |
-| **10 — Practical Project Examples** | `examples/` are working codebases, but lack **learning case studies** explaining *why* product, UX, design direction, component, QA, and Figma decisions were made. |
+| **01, Unified Entry Point** | No single guided "Start Here" decision router that maps *Idea + Experience Level + Product Type* to an exact lightweight or full workflow. |
+| **02, Experience-Based Learning Paths** | Existing `learning-paths/` lack structured **learning objectives, practical exercises, expected deliverables, and evaluation criteria** per level, and Level 0 lacks plain-English explanations of "what is a digital product / UI / UX / wireframe / design system". |
+| **03, Connected Skill System** | Skills lack unique IDs (`vd-01`…`vd-22`), machine-readable metadata (`skills/index.json`), experience-level tags, prerequisite/parallel dependency maps, and mapped agent roles. |
+| **04, Specialised Agent Orchestration** | `agents/` defines roles and boundaries, but lacks a formal **orchestration model** (single primary coordinator per workflow, explicit handoff payload, shared context, and anti-duplication rules). |
+| **05, Project Workspace** | No reusable, lightweight project workspace template (`project-template/` or `workspaces/`) showing where discovery, research, IA, tokens, code, QA, and handoff artefacts live. |
+| **06, Product Workflow Engine** | No adaptive playbooks for the 5 product categories (SaaS dashboards, ecommerce, mobile apps, marketing sites, internal tools) that scale research/UX rigour to project complexity. |
+| **07, Design Quality Engine** | `quality-standards/` defines 7 qualitative docs, but lacks a unified, non-arbitrary evaluation matrix separating **automated checks**, **manual reviews**, and **untested criteria**. |
+| **08, Design-to-Code-to-Figma** | `methodology/chrome-to-figma.md` needs integration of Phase 3.2/3.3 empirical findings (e.g. `position: fixed` omission `FIG-02`, manual bottom-nav reconstruction, editable text/SVG vector expectations). |
+| **09, Starter Kit Improvements** | Starters work and pass Lighthouse 100; minor gap `VIS-02` (inline styles in `vanilla-html-css/index.html`) and clearer guided-workflow README links. |
+| **10, Practical Project Examples** | `examples/` are working codebases, but lack **learning case studies** explaining *why* product, UX, design direction, component, QA, and Figma decisions were made. |
 | **Tool-Agnostic Separation** | Universal UX/design knowledge vs tool-specific adapters (Antigravity, Cursor, Claude Code, VS Code) should be explicitly separated in `integrations/` and `docs/phase-4/tool-adapters.md`. |
 
 ---

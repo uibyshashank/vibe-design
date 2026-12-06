@@ -1,6 +1,6 @@
 # Design Inspiration
 
-Use inspiration sites to study layout patterns, typography, and real product flows—never to copy full designs or brand assets.
+Use inspiration sites to study layout patterns, typography, and real product flows, never to copy full designs or brand assets.
 
 | Resource | Category | Explanation & Why Explore | Level | Pricing / Licence | Verified |
 | --- | --- | --- | --- | --- | --- |

@@ -1,4 +1,4 @@
-# Level 0 — Absolute Beginner
+# Level 0: Absolute Beginner
 
 **Who this is for:** Someone with zero experience in Figma, HTML, CSS, JavaScript, or AI coding agents.
 
@@ -10,7 +10,7 @@ By the end of this path, you will understand how digital products are planned an
 
 ## 3. Core Concepts Explained Simply
 - **What is a digital product?** Any website or app people use to solve a problem (like booking a doctor's visit or tracking expenses).
-- **What is UI (User Interface) design?** How the product looks and feels—buttons, text, colours, spacing, and icons.
+- **What is UI (User Interface) design?** How the product looks and feels, buttons, text, colours, spacing, and icons.
 - **What is UX (User Experience) design?** How easy and logical the product is to use from start to finish.
 - **What is product discovery?** Deciding *who* the product is for and *what problem* it solves before designing screens.
 - **What is user research?** Looking at real user needs and existing products so you make decisions based on evidence, not guesses.
@@ -40,4 +40,4 @@ By the end of this path, you will understand how digital products are planned an
 - [ ] You can explain the difference between UI, UX, and a wireframe in your own words.
 
 ## 8. Next Learning Stage
-- [Level 1 — Beginner Designer](beginner-designer.md)
+- [Level 1: Beginner Designer](beginner-designer.md)

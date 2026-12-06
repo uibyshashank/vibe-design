@@ -31,7 +31,7 @@ Verified open-source and notable design engineering repositories to study and re
 | [Next.js](https://github.com/vercel/next.js) | React Framework | Full-stack React framework with routing, SSR, and image optimisation. | Level 2–4 | Open Source / MIT | 2026-12-06 |
 | [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss) | CSS Framework | Utility-first CSS framework that maps cleanly to spacing and colour tokens. | Level 1–4 | Open Source / MIT | 2026-12-06 |
 | [Motion](https://github.com/motiondivision/motion) | Animation | Production animation library for React & JS (formerly Framer Motion). Core is MIT; optional Motion+ add-ons are paid. | Level 2–4 | Open Source / MIT (core) | 2026-12-06 |
-| [GSAP](https://github.com/greensock/GSAP) | Animation | Powerful timeline & scroll animation engine (acquired by Webflow). Free for most commercial use, **not** open source—uses proprietary Standard "No Charge" GSAP License (cannot power competing no-code animation builders). | Level 3–4 | Free-to-use / Proprietary GSAP License | 2026-12-06 |
+| [GSAP](https://github.com/greensock/GSAP) | Animation | Powerful timeline & scroll animation engine (acquired by Webflow). Free for most commercial use, **not** open source, uses proprietary Standard "No Charge" GSAP License (cannot power competing no-code animation builders). | Level 3–4 | Free-to-use / Proprietary GSAP License | 2026-12-06 |
 
 ## D. Design Engineering & Inspiration
 

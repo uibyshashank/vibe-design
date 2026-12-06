@@ -1,4 +1,4 @@
-# Level 4 — Senior Designer
+# Level 4: Senior Designer
 
 **Who this is for:** Experienced designers focusing on design architecture, product strategy, scalable design systems, research synthesis, technical feasibility, and design engineering.
 
@@ -6,7 +6,7 @@
 Architect scalable multi-product design systems, synthesise mixed-methods research into product strategy, establish accessibility engineering standards, and critique AI-generated interfaces rigorously.
 
 ## 2. Prerequisites
-- [Level 3 — Experienced Designer](mid-level-designer.md) and multi-project product design leadership.
+- [Level 3: Experienced Designer](mid-level-designer.md) and multi-project product design leadership.
 
 ## 3. Recommended Skills & Focus Areas
 
@@ -20,7 +20,7 @@ Architect scalable multi-product design systems, synthesise mixed-methods resear
 
 3. **Complex Interaction Design & Accessibility Strategy**
    - Apply [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/) for composite widgets (modals, drawers, comboboxes, data tables).
-   - Define accessibility acceptance criteria at the ticket/brief level—not as a post-build audit.
+ - Define accessibility acceptance criteria at the ticket/brief level, not as a post-build audit.
 
 4. **Design Engineering & AI Critique**
    - Customise [Global Agent Rules](../agents/global-rules.md) for specific product domains (fintech, healthcare, ecommerce, SaaS).

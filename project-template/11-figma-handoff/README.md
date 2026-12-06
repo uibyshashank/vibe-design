@@ -1,4 +1,4 @@
-# 11 — Figma & Handoff
+# 11: Figma & Handoff
 
 **Skills:** `vd-20` (`Chrome-to-Figma Import`), `vd-22` (`Design Handoff`) · **Owners:** `Browser QA Engineer`, `UI Designer`, `Design System Architect`
 

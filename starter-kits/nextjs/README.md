@@ -13,6 +13,6 @@ npm run dev
 Open `http://localhost:3000` in **Google Chrome**.
 
 ## Scripts
-- `npm run dev` — Start local development server.
-- `npm run build` — Build production bundle.
-- `npm run typecheck` — Run TypeScript validation (`tsc --noEmit`).
+- `npm run dev`: Start local development server.
+- `npm run build`: Build production bundle.
+- `npm run typecheck`: Run TypeScript validation (`tsc --noEmit`).

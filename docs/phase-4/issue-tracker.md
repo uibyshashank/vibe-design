@@ -1,4 +1,4 @@
-# Phase 4 — Issue Tracker
+# Phase 4: Issue Tracker
 
 | ID | Milestone | Description | Status |
 | --- | --- | --- | --- |

@@ -4,7 +4,7 @@ Non-destructive helper scripts for validating Vibe Design before committing or o
 
 ## Available Scripts
 
-- [`validation/validate_repo.py`](validation/validate_repo.py) — Checks internal Markdown links, required root files, 11-section skill metadata, duplicate resource URLs, `.env` files, and accidental secrets or personal paths.
+- [`validation/validate_repo.py`](validation/validate_repo.py): Checks internal Markdown links, required root files, 11-section skill metadata, duplicate resource URLs, `.env` files, and accidental secrets or personal paths.
 
 ## Usage
 

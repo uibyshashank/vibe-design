@@ -1,4 +1,4 @@
-# Level 1 — Beginner Designer
+# Level 1: Beginner Designer
 
 **Who this is for:** You know basic UI/UX terms and want hands-on practice with layout, typography, colour, user flows, wireframing, basic Figma, and responsive design.
 
@@ -6,7 +6,7 @@
 Design and build a responsive 2-section web interface using structured tokens, clear visual hierarchy, and a clean user flow.
 
 ## 2. Prerequisites
-- Completion of [Level 0 — Absolute Beginner](absolute-beginner.md) or basic familiarity with UI elements.
+- Completion of [Level 0: Absolute Beginner](absolute-beginner.md) or basic familiarity with UI elements.
 
 ## 3. Recommended Skills
 - [`user-flow-design`](../skills/information-architecture/user-flow-design.md)
@@ -32,4 +32,4 @@ Design and build a responsive 2-section web interface using structured tokens, c
 - [ ] Empty and error states are explicitly handled.
 
 ## 7. Next Learning Stage
-- [Level 2 — Intermediate / Junior Designer](junior-designer.md)
+- [Level 2: Intermediate / Junior Designer](junior-designer.md)

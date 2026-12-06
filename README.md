@@ -2,7 +2,7 @@
 
 > **Design without boundaries. Build with intelligence.**
 
-An open-source **guided Design Engineering system** that helps people move from a raw idea to a working, browser-validated digital product and a refined Figma file—through AI-assisted design, structured workflows, and measurable quality standards.
+An open-source **guided Design Engineering system** that helps people move from a raw idea to a working, browser-validated digital product and a refined Figma file, through AI-assisted design, structured workflows, and measurable quality standards.
 
 ---
 
@@ -18,11 +18,11 @@ Whether you have never opened a terminal or you lead a multi-squad design team, 
 
 | Level | Who You Are | Where to Start |
 | --- | --- | --- |
-| **Level 0 — Absolute Beginner** | Never used Figma, HTML/CSS, React, or AI agents | [Guided Entry](getting-started/guided-entry.md) & [Level 0 Path](learning-paths/absolute-beginner.md) |
-| **Level 1 — Beginner** | Learning layout, typography, colour, flows & wireframes | [Level 1 Path](learning-paths/beginner-designer.md) & [Design Knowledge](design-knowledge/README.md) |
-| **Level 2 — Intermediate** | Building IA, interaction states, components & WCAG AA | [Level 2 Path](learning-paths/junior-designer.md) & [Skills](skills/README.md) |
-| **Level 3 — Experienced** | Design engineering, browser QA & design-to-code parity | [Level 3 Path](learning-paths/mid-level-designer.md) & [Methodology](methodology/README.md) |
-| **Level 4 — Senior & Design Lead** | 3-tier tokens, RFC governance, research & AI orchestration | [Senior Path](learning-paths/senior-designer.md) & [Design Lead Path](learning-paths/design-lead.md) |
+| **Level 0, Absolute Beginner** | Never used Figma, HTML/CSS, React, or AI agents | [Guided Entry](getting-started/guided-entry.md) & [Level 0 Path](learning-paths/absolute-beginner.md) |
+| **Level 1, Beginner** | Learning layout, typography, colour, flows & wireframes | [Level 1 Path](learning-paths/beginner-designer.md) & [Design Knowledge](design-knowledge/README.md) |
+| **Level 2, Intermediate** | Building IA, interaction states, components & WCAG AA | [Level 2 Path](learning-paths/junior-designer.md) & [Skills](skills/README.md) |
+| **Level 3, Experienced** | Design engineering, browser QA & design-to-code parity | [Level 3 Path](learning-paths/mid-level-designer.md) & [Methodology](methodology/README.md) |
+| **Level 4, Senior & Design Lead** | 3-tier tokens, RFC governance, research & AI orchestration | [Senior Path](learning-paths/senior-designer.md) & [Design Lead Path](learning-paths/design-lead.md) |
 
 ## The Complete Design Engineering Journey
 
@@ -42,7 +42,7 @@ See the full 15-stage specification in [Guided Workflow](docs/phase-4/guided-wor
 
 You do **not** have to run all 15 stages for every project:
 - **Light Track (4 stages):** For Level 0 first projects, personal pages, or simple landing pages (`Discovery -> Visual Direction -> AI Build -> Browser QA`).
-- **Standard Track (15 stages):** For SaaS dashboards, ecommerce storefronts, mobile apps, and internal tools—with parallel research, IA, and design tracks.
+- **Standard Track (15 stages):** For SaaS dashboards, ecommerce storefronts, mobile apps, and internal tools, with parallel research, IA, and design tracks.
 
 Start in 60 seconds with [Guided Entry](getting-started/guided-entry.md).
 
@@ -51,7 +51,7 @@ Start in 60 seconds with [Guided Entry](getting-started/guided-entry.md).
 - **Skill & Agent Orchestration:** 22 connected skills indexed with unique IDs (`vd-01`–`vd-22`), prerequisites, and parallel tracks in [`skills/index.json`](skills/index.json), coordinated by 9 non-overlapping specialist roles under [`agents/orchestration.md`](agents/orchestration.md) (with `Project Manager` as the single coordinator).
 - **Reusable Project Workspace:** [`project-template/`](project-template/README.md) provides `PROJECT-BRIEF.md`, `PROJECT-STATUS.md`, `DECISION-LOG.md`, and 12 populated stage folders (`01-discovery/`–`12-documentation/`) that adapt to Light or Standard tracks.
 - **5 Product-Category Workflows:** Adaptive playbooks in [`workflows/`](workflows/README.md) for [SaaS Dashboards](workflows/saas-dashboard.md), [Ecommerce](workflows/ecommerce.md), [Mobile Apps](workflows/mobile-app.md), [Marketing Websites](workflows/marketing-website.md), and [Internal Business Tools](workflows/internal-tool.md).
-- **Design Quality Engine:** [`quality-standards/design-quality-framework.md`](quality-standards/design-quality-framework.md) evaluates UX, Visual, Accessibility (WCAG 2.2 AA), Engineering, and Product Quality using strict `AUTOMATED`, `MANUAL`, and `NOT TESTED` evidence labels—never arbitrary numerical scores.
+- **Design Quality Engine:** [`quality-standards/design-quality-framework.md`](quality-standards/design-quality-framework.md) evaluates UX, Visual, Accessibility (WCAG 2.2 AA), Engineering, and Product Quality using strict `AUTOMATED`, `MANUAL`, and `NOT TESTED` evidence labels, never arbitrary numerical scores.
 
 ## AI Tool Integrations & Design-to-Figma Workflow
 
@@ -67,9 +67,9 @@ Vibe Design's core knowledge (`skills/`, `methodology/`, `workflows/`, `quality-
   - [React + TypeScript + Tailwind CSS](starter-kits/react-typescript/README.md) (primary starter)
   - [Next.js + TypeScript + Tailwind CSS](starter-kits/nextjs/README.md) (full-stack React starter)
 - **Working Examples & Decision Case Studies ([`examples/`](examples/README.md)):**
-  - [PulseMetrics — SaaS Dashboard](examples/saas-dashboard/README.md) ([Case Study](examples/saas-dashboard/CASE-STUDY.md))
-  - [Kanso Studio — Ecommerce Storefront](examples/ecommerce/README.md) ([Case Study](examples/ecommerce/CASE-STUDY.md))
-  - [Roamly — Mobile-First App](examples/mobile-app/README.md) ([Case Study](examples/mobile-app/CASE-STUDY.md))
+ - [PulseMetrics: SaaS Dashboard](examples/saas-dashboard/README.md) ([Case Study](examples/saas-dashboard/CASE-STUDY.md))
+ - [Kanso Studio: Ecommerce Storefront](examples/ecommerce/README.md) ([Case Study](examples/ecommerce/CASE-STUDY.md))
+ - [Roamly: Mobile-First App](examples/mobile-app/README.md) ([Case Study](examples/mobile-app/CASE-STUDY.md))
 
 ## Getting Started
 
@@ -101,8 +101,8 @@ Vibe Design's core knowledge (`skills/`, `methodology/`, `workflows/`, `quality-
 ## Contributing, Security & Licensing
 
 - **Contributing:** Read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Governance is documented in [GOVERNANCE.md](GOVERNANCE.md) and support in [SUPPORT.md](SUPPORT.md).
-- **Security:** See [SECURITY.md](SECURITY.md) and [Quality Standards — Security](quality-standards/security.md). Never commit `.env` files, API keys, or personal paths.
-- **Licence:** Original Vibe Design code, templates, and documentation are released under the [MIT License](LICENSE). Third-party libraries, tools, and external skills retain their own licences — see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- **Security:** See [SECURITY.md](SECURITY.md) and [Quality Standards: Security](quality-standards/security.md). Never commit `.env` files, API keys, or personal paths.
+- **Licence:** Original Vibe Design code, templates, and documentation are released under the [MIT License](LICENSE). Third-party libraries, tools, and external skills retain their own licences: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Roadmap & Current Limitations
 

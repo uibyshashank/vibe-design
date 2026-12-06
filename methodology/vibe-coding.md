@@ -11,7 +11,7 @@ Instead of waiting weeks to see how a design feels in a browser, you build inter
 - **Zero-build option:** Vanilla HTML, CSS, and JavaScript (`starter-kits/vanilla-html-css/`).
 - **Full-stack React option:** Next.js (`starter-kits/nextjs/`).
 
-Do not force one stack onto every project—choose what fits the product's requirements.
+Do not force one stack onto every project, choose what fits the product's requirements.
 
 ## 4. What the AI Agent Must Build
 Always instruct the agent to implement:

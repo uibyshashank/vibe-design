@@ -4,7 +4,7 @@
 `user-flow-design`
 
 ## Purpose
-Map step-by-step user journeys—including happy paths, empty states, errors, and cancellations—before building screens.
+Map step-by-step user journeys (including happy paths, empty states, errors, and cancellations) before building screens.
 
 ## When to Use It
 After Product Discovery and before Wireframe Planning or Screen Generation.
@@ -32,7 +32,7 @@ A Mermaid user-flow diagram plus a table of screens and required UI states.
 - Mapping only the happy path and forgetting what happens when data is missing or an action fails.
 
 ## Beginner Explanation
-A user flow is a map of every step a person takes to finish a task—like directions from your front door to a destination, including what to do if a road is closed.
+A user flow is a map of every step a person takes to finish a task, like directions from your front door to a destination, including what to do if a road is closed.
 
 ## Advanced Considerations
 Account for authentication gates, permissions/roles, multi-tab state, and asynchronous background jobs.

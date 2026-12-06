@@ -4,7 +4,7 @@
 `accessibility`
 
 ## Purpose
-Build interfaces that everyone—including keyboard-only users, screen reader users, and people with low vision or motion sensitivity—can use independently.
+Build interfaces that everyone (including keyboard-only users, screen reader users, and people with low vision or motion sensitivity) can use independently.
 
 ## When to Use It
 From the very first wireframe through final browser QA and Figma handoff.

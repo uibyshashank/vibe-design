@@ -1,12 +1,12 @@
-# Level 3 — Experienced Designer / Design Engineer
+# Level 3: Experienced Designer / Design Engineer
 
 **Who this is for:** Mid-level/experienced designers improving advanced design systems, design engineering, AI-assisted development, frontend architecture, design-to-code workflows, browser QA, performance, and complex product experiences.
 
 ## 1. Learning Objectives
-Ship complex, multi-state product workflows end-to-end—maintaining token parity between code and Figma, enforcing quality gates, and collaborating seamlessly with engineers.
+Ship complex, multi-state product workflows end-to-end, maintaining token parity between code and Figma, enforcing quality gates, and collaborating seamlessly with engineers.
 
 ## 2. Prerequisites
-- [Level 2 — Intermediate / Junior Designer](junior-designer.md) and experience shipping production web/mobile features.
+- [Level 2: Intermediate / Junior Designer](junior-designer.md) and experience shipping production web/mobile features.
 
 ## 3. Recommended Skills
 - [`frontend-ui-development`](../skills/frontend-development/frontend-ui-development.md)
@@ -29,4 +29,4 @@ Ship complex, multi-state product workflows end-to-end—maintaining token parit
 - [ ] Zero generic AI UI clichés; tokens match 1:1 between CSS and Figma.
 
 ## 7. Next Learning Stage
-- [Level 4 — Senior Designer](senior-designer.md) & [Design Lead](design-lead.md)
+- [Level 4: Senior Designer](senior-designer.md) & [Design Lead](design-lead.md)

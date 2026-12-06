@@ -1,6 +1,6 @@
 # Guided Workflow
 
-Vibe Design connects 15 stages from **Idea** to **Developer Handoff**. You do **not** need to run all 15 stages for every project—choose the **Light Track** for simple pages or the **Standard Track** for full products.
+Vibe Design connects 15 stages from **Idea** to **Developer Handoff**. You do **not** need to run all 15 stages for every project, choose the **Light Track** for simple pages or the **Standard Track** for full products.
 
 ```mermaid
 flowchart TD

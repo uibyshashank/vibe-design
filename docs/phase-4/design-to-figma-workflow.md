@@ -6,13 +6,13 @@ The complete pipeline:
 ---
 
 ## 1. Browser Preparation & Viewport Selection
-1. Run the app locally and complete **Browser QA** (`vd-19`) first—never import broken layouts into Figma.
+1. Run the app locally and complete **Browser QA** (`vd-19`) first, never import broken layouts into Figma.
 2. Close dev overlays, cookie banners, or extension popups that obscure the page.
 3. Set Chrome to exact target viewports: **`375×812`** (Mobile), **`768×1024`** (Tablet), and **`1440×900`** (Desktop).
 
 ## 2. Extension Requirements & Import Procedure
 - **Browser Requirement:** Chrome-to-Figma capture extensions (such as `html.to.design` or extension ID `fkmaohpngenfoccdgceedjkfhkdcohmg`) require a **Chromium-based browser** to read `localhost` DOM nodes directly.
-- **Important:** Different extensions have different capabilities, pricing, and CSS support—do not assume all extensions behave identically.
+- **Important:** Different extensions have different capabilities, pricing, and CSS support, do not assume all extensions behave identically.
 - **Procedure:** Open the `localhost` tab at the target viewport -> trigger your extension capture -> paste/import into a dedicated Figma page (`01 - Imported Captures`).
 
 ## 3. Post-Import Layer Inspection Checklist (Roamly Evidence)

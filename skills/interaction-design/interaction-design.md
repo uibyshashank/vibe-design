@@ -33,7 +33,7 @@ Interactive components with complete state coverage and keyboard support.
 - Leaving buttons clickable with no feedback while a request is in flight, causing duplicate submissions.
 
 ## Beginner Explanation
-Interaction Design is how a product talks back to the user—showing a spinner while saving, a green check when done, or a helpful tip if something goes wrong.
+Interaction Design is how a product talks back to the user, showing a spinner while saving, a green check when done, or a helpful tip if something goes wrong.
 
 ## Advanced Considerations
 Use optimistic UI updates carefully with automatic rollback on server error, and announce async status changes via `aria-live="polite"`.

@@ -1,4 +1,4 @@
-# Phase 4 — System Architecture
+# Phase 4: System Architecture
 
 Vibe Design is structured as a **two-layer, Markdown-first Design Engineering System** with a lightweight machine-readable skill index (`skills/index.json`) and zero heavy runtime frameworks.
 

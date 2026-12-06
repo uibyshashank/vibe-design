@@ -15,7 +15,7 @@ After core layout and functional states are working.
 ## Step-by-Step Instructions
 1. Identify where a small transition clarifies state change (e.g., modal open/close, toast appear, accordion expand).
 2. Keep durations fast: **120ms–220ms** with natural easing (`cubic-bezier(0.22, 1, 0.36, 1)` or `ease-out`).
-3. Animate only GPU-friendly properties (`transform`, `opacity`)—avoid animating `width`, `height`, or `top/left`.
+3. Animate only GPU-friendly properties (`transform`, `opacity`), avoid animating `width`, `height`, or `top/left`.
 4. Disable or simplify motion when `prefers-reduced-motion: reduce` is active.
 
 ## Expected Outputs
@@ -30,7 +30,7 @@ Clean CSS/Motion microinteractions that feel responsive and never block input.
 - Adding slow 800ms bouncy animations to everyday buttons that users click dozens of times.
 
 ## Beginner Explanation
-Microinteractions are the tiny, helpful details—like a button gently pressing down or a notification sliding in smoothly—that make an app feel alive and responsive.
+Microinteractions are the tiny, helpful details (like a button gently pressing down or a notification sliding in smoothly) that make an app feel alive and responsive.
 
 ## Advanced Considerations
 Coordinate focus management with exit animations (e.g., keep modal mounted until exit finishes or return focus immediately on close).

@@ -1,8 +1,8 @@
-# Phase 4 — Final Closure Report
+# Phase 4: Final Closure Report
 
 **Project:** Vibe Design  
 **Audit Date:** 2026-12-06  
-**Status:** Milestone 4.6 Complete — Phase 4 Closed
+**Status:** Milestone 4.6 Complete, Phase 4 Closed
 
 ---
 
@@ -37,13 +37,13 @@ Phase 4 evolved Vibe Design from a well-organised collection of prompts, skills,
 - **Phase 4 docs (`docs/phase-4/`):** `15` Markdown files (including `FINAL-CLOSURE-REPORT.md`)
 
 ## E. Validation Results
-- **`python3 scripts/validation/validate_repo.py`:** `exit code 0` — `markdown`, `skills` (including `skills/index.json` DAG), `links`, `duplicates`, `secrets` all `[VERIFIED]`.
+- **`python3 scripts/validation/validate_repo.py`:** `exit code 0`: `markdown`, `skills` (including `skills/index.json` DAG), `links`, `duplicates`, `secrets` all `[VERIFIED]`.
 - **Node.js Projects (`starter-kits/react-typescript`, `starter-kits/nextjs`, `examples/saas-dashboard`, `examples/ecommerce`, `examples/mobile-app`):** `tsc --noEmit`, production builds, and `npm audit` (`0` vulnerabilities) all `[VERIFIED]`.
 - **Not Re-Run in 4.6:** Live Chrome screenshots (already `[VERIFIED]` in Phase 3.1/3.2; post-`VIS-02` Vanilla HTML screenshot remains `[NOT TESTED]`), third-party IDE execution (Cursor/Claude Code/v0/Bolt/Lovable remain `[NOT TESTED]`), and live human user studies.
 
 ## F. Known Limitations (Carried Honestly from Phases 3 & 4)
-1. **`FIG-02` (`P2` — Documented Limitation):** Roamly's `position: fixed` bottom nav was omitted during Chrome-to-Figma import; manual Figma reconstruction is documented in `design-to-figma-workflow.md`.
-2. **`FIG-03` (`P3` — Blocked):** Chrome extension `fkmaohpngenfoccdgceedjkfhkdcohmg` display name/version via `chrome://extensions/` was blocked by Chrome DevTools MCP flags (`--categoryExtensions`).
+1. **`FIG-02` (`P2`: Documented Limitation):** Roamly's `position: fixed` bottom nav was omitted during Chrome-to-Figma import; manual Figma reconstruction is documented in `design-to-figma-workflow.md`.
+2. **`FIG-03` (`P3`: Blocked):** Chrome extension `fkmaohpngenfoccdgceedjkfhkdcohmg` display name/version via `chrome://extensions/` was blocked by Chrome DevTools MCP flags (`--categoryExtensions`).
 3. **`VIS-02` Post-Edit Screenshot (`NOT TESTED`):** CSS class extraction in `starter-kits/vanilla-html-css/` was verified by code inspection and `validate_repo.py`, not re-screenshotted in Chrome.
 4. **Marketing & Internal Tool Examples (`NOT TESTED` as codebases):** Verified via structural documentation walkthroughs only; no standalone example apps exist in `examples/` yet.
 5. **Third-Party AI Agents (`NOT TESTED`):** Portable Markdown adapters are documented, not live-executed in Cursor, Claude Code, v0, Bolt, or Lovable.

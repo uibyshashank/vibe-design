@@ -1,4 +1,4 @@
-# Phase G — Senior Designer & Design Lead Review
+# Phase G: Senior Designer & Design Lead Review
 
 **Audit Date:** 2026-12-06  
 **Method:** Critical evaluation of `learning-paths/senior-designer.md`, `learning-paths/design-lead.md`, `skills/design-systems/design-systems.md`, `methodology/`, and `quality-standards/` from the perspective of Senior Product Designers, Design Engineers, and Design Leads.

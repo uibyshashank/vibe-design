@@ -12,7 +12,7 @@ Before you build your first project, here is what you need. Everything listed he
 
 ## 2. Needed Only for React / Next.js Starter Kits
 
-If you only want to try the **Vanilla HTML/CSS/JS** starter kit, you do **not** need to install Node.js or Git—you can open `index.html` directly in Chrome.
+If you only want to try the **Vanilla HTML/CSS/JS** starter kit, you do **not** need to install Node.js or Git, you can open `index.html` directly in Chrome.
 
 To run the **React + TypeScript** or **Next.js** starter kits:
 

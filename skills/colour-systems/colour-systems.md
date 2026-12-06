@@ -25,7 +25,7 @@ A complete CSS custom properties colour palette with verified contrast ratios.
 ## Quality Checklist
 - [ ] Every body text pair passes WCAG AA (>= 4.5:1).
 - [ ] Meaning never relies on colour alone (pair with icons or text labels).
-- [ ] No hardcoded hex codes scattered inside components—tokens only.
+- [ ] No hardcoded hex codes scattered inside components, tokens only.
 
 ## Common Mistakes
 - Light grey placeholder or secondary text on white backgrounds that fails contrast checks.

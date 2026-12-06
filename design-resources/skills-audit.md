@@ -15,12 +15,12 @@ This audit documents the skills discovered in the local AI agent environment alo
 ## 2. Beginner Starting Index (Which Skills to Use First)
 
 If you are just starting, ignore the 4,900+ external skills and use these **6 foundational Vibe Design skills** in order:
-1. [`product-discovery`](../skills/discovery/product-discovery.md) — Understand the problem before building.
-2. [`user-flow-design`](../skills/information-architecture/user-flow-design.md) — Map the steps and error states.
-3. [`wireframe-planning`](../skills/wireframing/wireframe-planning.md) — Plan structure before colour.
-4. [`visual-design`](../skills/visual-design/visual-design.md) — Set clean typography, contrast, and spacing.
-5. [`frontend-ui-development`](../skills/frontend-development/frontend-ui-development.md) — Build accessible, responsive components.
-6. [`browser-qa`](../skills/browser-testing/browser-qa.md) — Verify visually and functionally in Chrome.
+1. [`product-discovery`](../skills/discovery/product-discovery.md): Understand the problem before building.
+2. [`user-flow-design`](../skills/information-architecture/user-flow-design.md): Map the steps and error states.
+3. [`wireframe-planning`](../skills/wireframing/wireframe-planning.md): Plan structure before colour.
+4. [`visual-design`](../skills/visual-design/visual-design.md): Set clean typography, contrast, and spacing.
+5. [`frontend-ui-development`](../skills/frontend-development/frontend-ui-development.md): Build accessible, responsive components.
+6. [`browser-qa`](../skills/browser-testing/browser-qa.md): Verify visually and functionally in Chrome.
 
 ## 3. Detailed Audit of Relevant Existing Installed Skills
 

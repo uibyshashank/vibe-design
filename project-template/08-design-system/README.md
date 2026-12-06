@@ -1,4 +1,4 @@
-# 08 — Design System
+# 08: Design System
 
 **Skills:** `vd-11` (`Component Architecture`), `vd-12` (`Design Systems`) · **Owner:** `Design System Architect`  
 *(Optional on single-page Light Track projects.)*

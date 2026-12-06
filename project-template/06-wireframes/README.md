@@ -1,4 +1,4 @@
-# 06 — Wireframes
+# 06: Wireframes
 
 **Skill:** `vd-06` (`Wireframe Planning`) · **Owner:** `UX Designer`
 

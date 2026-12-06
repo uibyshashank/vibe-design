@@ -1,7 +1,7 @@
-# Phase 4 — Guided Design Engineering System
+# Phase 4: Guided Design Engineering System
 
 **Objective:** Evolve Vibe Design from a collection of prompts and skills into a connected, tool-agnostic, guided design engineering system for Levels 0–4.  
-**Overall Status:** `Completed (Phase 4 Closed — Ready with Documented Limitations)`
+**Overall Status:** `Completed (Phase 4 Closed, Ready with Documented Limitations)`
 
 ## Milestone Status
 

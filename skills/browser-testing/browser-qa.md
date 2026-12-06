@@ -31,7 +31,7 @@ A completed Browser QA report listing passed checks and any defects to fix.
 - Checking only a desktop screenshot and missing broken mobile menus or console errors.
 
 ## Beginner Explanation
-Browser QA means opening your site in Chrome like a real user—clicking everything, shrinking the window to phone size, and checking for any broken parts.
+Browser QA means opening your site in Chrome like a real user, clicking everything, shrinking the window to phone size, and checking for any broken parts.
 
 ## Advanced Considerations
 Automate critical user journeys and responsive screenshot checks using Playwright in CI.

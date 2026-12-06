@@ -1,4 +1,4 @@
-# 12 — Documentation
+# 12: Documentation
 
 **Skill:** `vd-22` (`Design Handoff`) · **Owner:** `Project Manager`
 

@@ -9,4 +9,4 @@ UX Laws are well-researched psychological principles about how people perceive a
 - **Jakob's Law:** Users spend most of their time on *other* sites, so they prefer familiar patterns (shopping cart top-right, search bar at top, `Esc` closes modals).
 - **Miller's Law:** People hold ~7 (±2) chunks of information in working memory. Break long forms into logical steps or sections.
 - **Tesler's Law (Conservation of Complexity):** Every product has inherent complexity; do not push unnecessary technical complexity onto the user.
-- **Aesthetic-Usability Effect:** Clean, well-aligned interfaces feel easier to use—even before users click anything—but beauty never excuses broken functionality.
+- **Aesthetic-Usability Effect:** Clean, well-aligned interfaces feel easier to use (even before users click anything) but beauty never excuses broken functionality.

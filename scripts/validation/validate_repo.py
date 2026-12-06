@@ -7,6 +7,7 @@ Non-destructive checks for links, skill metadata, duplicates, and accidental sec
 import argparse
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -184,9 +185,33 @@ def check_secrets():
     return errors
 
 
+def check_em_dashes():
+    errors = []
+    binary_exts = {".png", ".jpg", ".jpeg", ".webp", ".ico", ".woff2", ".mp4"}
+    try:
+        tracked = subprocess.check_output(
+            ["git", "-C", str(ROOT), "ls-files"], text=True
+        ).splitlines()
+        candidates = [ROOT / rel for rel in tracked]
+    except Exception:
+        candidates = list(iter_files())
+
+    for path in candidates:
+        if not path.is_file() or path.suffix.lower() in binary_exts:
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            continue
+        for lineno, line in enumerate(text.splitlines(), start=1):
+            if "\u2014" in line:
+                errors.append(f"Em dash (U+2014) in {path.relative_to(ROOT)}:{lineno}")
+    return errors
+
+
 def main():
     parser = argparse.ArgumentParser(description="Validate Vibe Design repository")
-    parser.add_argument("--checks", default="markdown,skills,links,duplicates,secrets")
+    parser.add_argument("--checks", default="markdown,skills,links,duplicates,secrets,em_dash")
     args = parser.parse_args()
     selected = {c.strip() for c in args.checks.split(",") if c.strip()}
 
@@ -196,6 +221,7 @@ def main():
         "links": check_links,
         "duplicates": check_duplicates,
         "secrets": check_secrets,
+        "em_dash": check_em_dashes,
     }
 
     all_errors = []

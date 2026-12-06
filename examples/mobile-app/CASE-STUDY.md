@@ -4,13 +4,13 @@
 **Roamly** (`examples/mobile-app/`) is a mobile-first (`375×812`) trip and expense tracker used as Vibe Design's primary **end-to-end Phase 3 validation subject** (from Product Discovery through live Chrome QA and live Figma import).
 
 ## 2. Original Problem
-Mobile web prototypes often feel like shrunken desktop sites—with tiny tap targets (`< 44px`), missing offline feedback, and unlinked form validation errors.
+Mobile web prototypes often feel like shrunken desktop sites, with tiny tap targets (`< 44px`), missing offline feedback, and unlinked form validation errors.
 
 ## 3. Target Users
 - **Assumed User Segment (Not Field-Interviewed):** Travellers logging quick expenses and checking packing items one-handed on a phone (`375×812`) in low-connectivity environments.
 
 ## 4. Product Decisions
-- Scoped v1 strictly to 3 tabs (`Trips`, `Expenses`, `Checklist`) plus an `Add Expense` modal and `Test Offline` banner—explicitly excluding currency conversion and bank sync.
+- Scoped v1 strictly to 3 tabs (`Trips`, `Expenses`, `Checklist`) plus an `Add Expense` modal and `Test Offline` banner, explicitly excluding currency conversion and bank sync.
 - Constrained layout to `max-w-md` (`448px`) centred on desktop so it feels native on mobile and clean on larger screens.
 
 ## 5. Research & UX Process
@@ -34,7 +34,7 @@ Mobile web prototypes often feel like shrunken desktop sites—with tiny tap tar
 ## 11. QA Findings (`[VERIFIED]` in Live Chrome)
 - Tested at `375×812`, `768×1024`, and `1440×900`: bottom tabs, Add-Expense invalid/valid submit (`$53` -> `$61`), Offline alert, modal focus trap, `Escape` focus return, and `100/100` Lighthouse Desktop Accessibility with zero console errors.
 
-## 12. Figma Workflow (`[PARTIAL]` — Live Tested in Phase 3.2/3.3)
+## 12. Figma Workflow (`[PARTIAL]`: Live Tested in Phase 3.2/3.3)
 - **Verified:** Imported into Figma (`Vibe Design – Figma`, `Page 1`) with Auto Layout (`Container` `448 × 876`), editable `SF Pro` text layers, editable Lucide SVG `Vector` strokes, and exact `#115E59` colour fidelity.
 - **Limitation (`FIG-02`):** The `position: fixed` bottom navigation bar was omitted during import and requires manual reconstruction in Figma ([`docs/phase-4/design-to-figma-workflow.md`](../../docs/phase-4/design-to-figma-workflow.md)).
 

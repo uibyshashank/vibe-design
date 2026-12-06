@@ -7,7 +7,7 @@ Every agent in Vibe Design must obey these shared rules without exception.
 2. Function before visual effects.
 3. Consistency before unnecessary variation.
 4. Accessibility from the beginning (WCAG AA >= 4.5:1 text contrast, >= 44x44px touch targets, full keyboard support).
-5. Design decisions must fit the product's audience and context—never force one visual style on every product.
+5. Design decisions must fit the product's audience and context, never force one visual style on every product.
 
 ## 2. Scope & File Discipline
 - Never modify unrelated files without a clear requirement.

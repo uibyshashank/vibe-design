@@ -24,7 +24,7 @@ A Competitor Comparison Matrix and a 3-point takeaway summary.
 
 ## Quality Checklist
 - [ ] Only real, verified products are included.
-- [ ] Analysis focuses on UX, IA, and workflows—not just visual screenshots.
+- [ ] Analysis focuses on UX, IA, and workflows, not just visual screenshots.
 - [ ] No proprietary branding, copy, or complete layouts are copied.
 
 ## Common Mistakes

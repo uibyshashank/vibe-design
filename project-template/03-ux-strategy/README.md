@@ -1,4 +1,4 @@
-# 03 — UX Strategy
+# 03: UX Strategy
 
 **Skills:** `vd-01`, `vd-04` · **Owner:** `UX Designer`  
 *(May be combined with `01-discovery/` on Light Track.)*

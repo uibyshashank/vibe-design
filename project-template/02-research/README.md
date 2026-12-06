@@ -1,4 +1,4 @@
-# 02 — Research
+# 02: Research
 
 **Skills:** `vd-02` (`UX Research`), `vd-03` (`Competitor Analysis`) · **Owner:** `Design Researcher`  
 *(May be skipped on Light Track for simple personal/landing pages.)*

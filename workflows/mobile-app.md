@@ -27,7 +27,7 @@ Mobile-first web apps, travel/productivity companions, and thumb-zone-optimised 
 
 ## 8. QA & Figma Handoff Requirements
 - Test `375×812` primary viewport in Chrome (tab switching, modal focus trap, toast above bottom nav, offline alert).
-- **Important Figma Limitation (`FIG-02`):** `position: fixed` bottom navigation bars may be omitted by Chrome-to-Figma importers—manually reconstruct the `56px` bottom tab bar frame in Figma during Refinement (`vd-20`).
+- **Important Figma Limitation (`FIG-02`):** `position: fixed` bottom navigation bars may be omitted by Chrome-to-Figma importers, manually reconstruct the `56px` bottom tab bar frame in Figma during Refinement (`vd-20`).
 
 ## 9. Completion Criteria
 - [ ] All touch targets `>= 44×44px`; zero horizontal overflow at `375×812`.

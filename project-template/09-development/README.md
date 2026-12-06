@@ -1,4 +1,4 @@
-# 09 — Development
+# 09: Development
 
 **Skills:** `vd-13` (`Responsive`), `vd-14` (`Accessibility`), `vd-15` (`Interaction`), `vd-16` (`Microinteractions`), `vd-18` (`Frontend UI Dev`) · **Owner:** `Frontend Engineer`
 

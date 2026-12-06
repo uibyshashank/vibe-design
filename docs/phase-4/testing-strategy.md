@@ -1,4 +1,4 @@
-# Phase 4 — Testing Strategy
+# Phase 4: Testing Strategy
 
 Vibe Design separates **automated repository/code checks** from **manual browser/Figma inspections** and never conflates them.
 

@@ -1,4 +1,4 @@
-# Phase E — Chrome-to-Figma Workflow Validation (Phase 3.2)
+# Phase E: Chrome-to-Figma Workflow Validation (Phase 3.2)
 
 **Audit Date:** 2026-12-06  
 **Target Extension ID:** `fkmaohpngenfoccdgceedjkfhkdcohmg`  
@@ -25,10 +25,10 @@
 
 ## 3. Browser Comparison & Known Limitations (`[VERIFIED]`)
 
-1. **Fixed Bottom Navigation Omitted (`FIG-02` — `[PARTIAL]`):**
+1. **Fixed Bottom Navigation Omitted (`FIG-02`: `[PARTIAL]`):**
    - **DOM & CSS Root Cause:** In `examples/mobile-app/src/App.tsx`, `<nav aria-label="Mobile navigation">` uses `position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); z-index: 30;`. Because it is positioned out of normal document flow (`position: fixed`), the importer captured the `Container` (`448 × 876`) without `<nav>`, leaving empty bottom space.
    - **Fix Policy Decision:** Preserved Roamly's working production `position: fixed` layout in the browser rather than altering production CSS for the importer.
    - **Figma Reconstruction Steps:** Create a `375 × 56` (or `448 × 56`) horizontal Auto Layout frame pinned to the bottom of the screen (`1px` `#E2E8F0` top stroke, `#FFFFFF` fill) containing 3 equal `fill-container` items (`Trips`, `Expenses`, `Checklist`) with `20×20` Lucide icons and `12px` SemiBold labels (`#115E59` active, `#475569` inactive).
 2. **Captured Width (`448px` vs `375px`):** The imported frame arrived at `448px` (`max-w-md` container width) rather than `375px`.
-3. **Extension Metadata (`FIG-03` — `[BLOCKED]`):** `chrome://extensions/` and `chrome-extension://fkmaohpngenfoccdgceedjkfhkdcohmg/options.html` are blocked by Chrome DevTools MCP without `--categoryExtensions`.
+3. **Extension Metadata (`FIG-03`: `[BLOCKED]`):** `chrome://extensions/` and `chrome-extension://fkmaohpngenfoccdgceedjkfhkdcohmg/options.html` are blocked by Chrome DevTools MCP without `--categoryExtensions`.
 4. **Post-Import Refinement Required:** Designers must manually reconstruct `position: fixed` navigation bars and convert repeated expense rows/buttons into Figma Component Variants.

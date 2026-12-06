@@ -7,7 +7,7 @@
 Define the problem, target users, core tasks, and v1 scope before designing screens or writing UI code.
 
 ## When to Use It
-At the start of any new product, feature, or redesign—before wireframing or generating components.
+At the start of any new product, feature, or redesign, before wireframing or generating components.
 
 ## Required Inputs
 - A 1–3 sentence product idea or feature request.

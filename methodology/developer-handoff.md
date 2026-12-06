@@ -1,7 +1,7 @@
 # Stage 9: Developer Handoff
 
 ## 1. What Is This?
-Developer handoff is the process of delivering clear, complete design specifications—and in Vibe Design, **verified starter/prototype code**—so engineers can ship accurately without guesswork.
+Developer handoff is the process of delivering clear, complete design specifications (and in Vibe Design, **verified starter/prototype code**) so engineers can ship accurately without guesswork.
 
 ## 2. Why Vibe Design Handoff Is Stronger
 In traditional workflows, engineers receive static frames and have to guess responsive behaviour, keyboard focus order, and error states. With Vibe Design, you hand off:

@@ -4,7 +4,7 @@
 `animation-direction`
 
 ## Purpose
-Establish coherent motion rules—timing, easing, choreography, and reduced-motion fallbacks—so animation serves comprehension rather than decoration.
+Establish coherent motion rules (timing, easing, choreography, and reduced-motion fallbacks) so animation serves comprehension rather than decoration.
 
 ## When to Use It
 When a product uses page transitions, scroll reveals, modal choreography, or data visualisations.
