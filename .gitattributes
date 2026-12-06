@@ -4,3 +4,25 @@
 *.jpeg binary
 *.webp binary
 *.svg text eol=lf
+
+# Documentation (excluded from GitHub language statistics)
+*.md linguist-documentation
+docs/** linguist-documentation
+getting-started/** linguist-documentation
+learning-paths/** linguist-documentation
+methodology/** linguist-documentation
+design-knowledge/** linguist-documentation
+design-resources/** linguist-documentation
+prompts/** linguist-documentation
+agents/** linguist-documentation
+skills/** linguist-documentation
+workflows/** linguist-documentation
+quality-standards/** linguist-documentation
+integrations/** linguist-documentation
+project-template/** linguist-documentation
+
+# Generated lockfiles, type definitions, and CI configs
+package-lock.json linguist-generated
+*.tsbuildinfo linguist-generated
+next-env.d.ts linguist-generated
+.github/** linguist-generated
